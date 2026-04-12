@@ -31,3 +31,5 @@ app.listen(PORT, () => {
   Allowed Frontend: ${allowedOrigin}
   `);
 });
+
+module.exports = app;
